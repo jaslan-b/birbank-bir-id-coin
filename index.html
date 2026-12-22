@@ -172,6 +172,17 @@ h2{font-size:20px;line-height:24px;font-weight:700;margin:24px 16px 16px}
 .field:nth-child(2) small{letter-spacing:.5px}.field:nth-child(3) span{letter-spacing:.7px}
 /* номера не превращаются в ссылки и не выделяются по тапу; копирование только кнопкой */
 .field{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* открыто на самом телефоне: у него свои часы, батарея и нижняя полоса, нарисованные убираем */
+@media (pointer:coarse) and (max-width:480px),(pointer:coarse) and (max-height:480px){
+body{background:#f7f6f6}
+.status,.home-ind{display:none}
+.nav,.ptop{padding-top:env(safe-area-inset-top)}
+.nav{height:auto}
+.bg{top:-44px}
+.scroll{padding-top:calc(56px + env(safe-area-inset-top))}
+.pscroll{padding-top:calc(64px + env(safe-area-inset-top));padding-bottom:calc(25px + env(safe-area-inset-bottom))}
+.tabs{bottom:calc(12px + env(safe-area-inset-bottom))}
+}
 
 </style><script>
 const __mock = (() => {
